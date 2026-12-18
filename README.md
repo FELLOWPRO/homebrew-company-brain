@@ -4,7 +4,7 @@ Official FELLOWPRO Homebrew tap for Apple Silicon Macs with macOS 13 Ventura or 
 
 ## Installation
 
-The first release is available once `Casks/company-brain.rb` appears in this repository. Homebrew checks the download against the SHA-256 digest in that file.
+Homebrew downloads the signed and notarized app from the DocBits CDN and verifies its SHA-256 checksum. See the [current version and checksum](Casks/company-brain.rb).
 
 ```sh
 brew tap fellowpro/company-brain
