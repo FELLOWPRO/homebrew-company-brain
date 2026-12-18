@@ -1,2 +1,32 @@
-# homebrew-company-brain
-Official Homebrew tap for DocBits Company Brain on Apple Silicon
+# DocBits Company Brain for macOS
+
+Official FELLOWPRO Homebrew tap for Apple Silicon Macs with macOS 13 Ventura or later.
+
+## Installation
+
+The first release is available once `Casks/company-brain.rb` appears in this repository. Homebrew checks the download against the SHA-256 digest in that file.
+
+```sh
+brew tap fellowpro/company-brain
+brew trust --cask fellowpro/company-brain/company-brain
+brew install --cask fellowpro/company-brain/company-brain
+open -a "Company Brain (Homebrew)"
+```
+
+The app includes local models for private mode and supports a local Ollama installation. For connected workspaces, select Sandbox (Test), Prod (EU) or Prod (US) and sign in through your browser.
+
+## Updating
+
+```sh
+brew update
+brew upgrade --cask fellowpro/company-brain/company-brain
+```
+
+## Removing the app
+
+```sh
+brew uninstall --cask fellowpro/company-brain/company-brain
+```
+
+This removes the application and leaves your local data on the Mac.
+
