@@ -1,6 +1,6 @@
 cask "company-brain" do
-  version "1.0.15"
-  sha256 "4ee8d84529210af9cd76edb15285b8da09e42a086db81200937a45bb475485d0"
+  version "1.0.16"
+  sha256 "f5145c878e985af128a5458d166852355546326769fa878dd1e661654a6a091f"
 
   url "https://docbits-videos.fra1.cdn.digitaloceanspaces.com/company-brain/macos/#{version}/Company-Brain-#{version}-arm64.zip"
   name "DocBits Company Brain"
